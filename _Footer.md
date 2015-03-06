@@ -1,1 +1,1 @@
-[Home に戻る](https://github.com/Kinokkory/wiwinwlh-jp/wiki)
+<div align="center"><a href="https://github.com/Kinokkory/wiwinwlh-jp/wiki">Home に戻る</a></div>
