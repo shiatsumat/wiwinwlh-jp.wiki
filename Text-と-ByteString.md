@@ -1,4 +1,4 @@
-## <a name="text-bytestring">Text と ByteString</a>
+# <a name="text-bytestring">Text と ByteString</a>
 
 ## 目次
 
