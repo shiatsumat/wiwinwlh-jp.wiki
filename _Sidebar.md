@@ -6,7 +6,7 @@
 * [遅延性](遅延性#laziness)
 * [Prelude](Prelude#prelude)
 * [Text と ByteString](Text と ByteString#text-bytestring)
-* [Applicative](Applicative#applicatives)
+* [アプリカティブ](アプリカティブ#applicatives)
 * [エラー処理](エラー処理#error-handling)
 * [高度なモナド](高度なモナド#advanced-monads)
 * [量化](量化#quantification)
