@@ -26,11 +26,7 @@ data List a where
   Cons :: a -> List a -> List a
 ```
 
-例えば、データ型 ``Term`` を考えると、全ての型になりうる ``a`` でパラメータ化された ``Term`` を受け取り、それを ``Succ`` するような項があることになります。
-For an example use consider the data type ``Term``, we have a term in which we
-``Succ`` which takes a ``Term`` parameterized by ``a`` which span all types.
-Problems arise between the clash whether (``a ~ Bool``) or (``a ~ Int``) when
-trying to write the evaluator.
+例えば、データ型 ``Term`` を考えると、全ての型になりうる ``a`` でパラメータ化された ``Term`` を受け取り、それを ``Succ`` するような項があることになります。評価器を書こうとすると、``a ~ Bool`` と ``a ~ Int`` が衝突し、問題が生じます。
 
 ```haskell
 data Term a
