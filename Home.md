@@ -83,7 +83,7 @@
     * [Haddock](基本#haddock)
 * [モナド](モナド#monad)
     * [モナド菩提への八正道](モナド#eightfold-path-to-monad-satori)
-    * [モナド神話](モナド#monadic-myths)
+    * [モナドについての神話](モナド#monadic-myths)
     * [法則](モナド#laws)
     * [do 記法](モナド#do-notation)
     * [Maybe](モナド#maybe)
