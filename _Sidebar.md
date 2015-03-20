@@ -1,4 +1,5 @@
 * [Home](Home)
+* [目次](Home#index)
 * [基本](基本#basic)
 * [モナド](モナド#monad)
 * [モナド変換子](モナド変換子#monad-transformers)
