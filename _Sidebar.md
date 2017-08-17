@@ -6,7 +6,7 @@
 * [言語拡張](言語拡張#language-extensions)
 * [遅延性](遅延性#laziness)
 * [Prelude](Prelude#prelude)
-* [Text と ByteString](Text と ByteString#text-bytestring)
+* [Text と ByteString](TextとByteString#text-bytestring)
 * [アプリカティブ](アプリカティブ#applicatives)
 * [エラー処理](エラー処理#error-handling)
 * [高度なモナド](高度なモナド#advanced-monads)
